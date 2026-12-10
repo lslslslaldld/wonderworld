@@ -4,6 +4,6 @@
   "private": true,
   "description": "A simple static Hello World page.",
   "scripts": {
-    "build": "echo 'Static HTML site: no build step required.'"
+    "build": "mkdir -p dist && cp index.html dist/index.html"
   }
 }
