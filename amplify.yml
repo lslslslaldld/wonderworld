@@ -2,12 +2,17 @@ version: 1
 frontend:
   phases:
     preBuild:
-      commands: []
+      commands:
+        - nvm install 22.12.0
+        - nvm use 22.12.0
+        - npm install
     build:
-      commands: []
+      commands:
+        - npm run build
   artifacts:
     baseDirectory: .
     files:
       - '**/*'
   cache:
-    paths: []
+    paths:
+      - node_modules/**/*
